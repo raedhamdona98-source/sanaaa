@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تسجيل الدخول وإنشاء الحساب - السنع</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="login-page" data-page="login">
+    <header>
+        <a href="index.html" class="logo logo-link">
+            <div class="logo-icon">
+                <img src="assets/al-sanaa-logo.png" alt="شعار السنع" class="logo-mark">
+            </div>
+            <div class="logo-text">ال<span>سنع</span></div>
+        </a>
+        <button class="menu-toggle" onclick="toggleMenu()">
+            <i class="fas fa-bars"></i>
+        </button>
+        <nav>
+            <ul id="nav-menu">
+                <li><a href="index.html#home">الرئيسية</a></li>
+                <li><a href="index.html#about">عن الحملة</a></li>
+                <li><a href="index.html#activities">الأنشطة</a></li>
+                <li><a href="index.html#join">شارك الآن</a></li>
+                <li><a href="login.html" class="nav-login-link">بوابة المشاركين</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="login-shell">
+        <section class="login-hero-card auth-shell">
+            <div class="login-intro">
+                <span class="login-kicker">حسابات المشاركين</span>
+                <h1>سجّل بحسابك الشخصي وادخل إلى بوابة الحملة</h1>
+                <p>أنشئ حسابًا بإيميلك الشخصي، ثم ادخل إلى صفحتك الداخلية لمتابعة المشاركات والتنبيهات والمهام الخاصة بك داخل حملة السنع.</p>
+
+                <div class="login-highlights">
+                    <div class="login-highlight">
+                        <i class="fas fa-user-shield"></i>
+                        <div>
+                            <strong>دخول آمن</strong>
+                            <span>اعتماد حقيقي عبر البريد الإلكتروني وكلمة المرور.</span>
+                        </div>
+                    </div>
+                    <div class="login-highlight">
+                        <i class="fas fa-address-card"></i>
+                        <div>
+                            <strong>صفحة داخلية خاصة</strong>
+                            <span>كل مشارك يحصل على صفحة مخصصة بعد تسجيل الدخول.</span>
+                        </div>
+                    </div>
+                    <div class="login-highlight">
+                        <i class="fas fa-envelope-open-text"></i>
+                        <div>
+                            <strong>استعادة كلمة المرور</strong>
+                            <span>يمكنك إعادة ضبط كلمة المرور من نفس البريد المسجل.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="login-panel auth-panel">
+                <div class="login-panel-header">
+                    <h2>بوابة الدخول</h2>
+                    <p>اختر تسجيل الدخول إذا كان لديك حساب، أو أنشئ حسابًا جديدًا بإيميلك الشخصي.</p>
+                </div>
+
+                <div class="auth-toggle" role="tablist" aria-label="اختيار نوع العملية">
+                    <button type="button" class="auth-tab active" data-auth-tab="login">تسجيل الدخول</button>
+                    <button type="button" class="auth-tab" data-auth-tab="register">إنشاء حساب</button>
+                </div>
+
+                <div class="auth-setup-note" id="auth-setup-note">
+                    اربط الموقع أولًا ببيانات Firebase داخل ملف <code>auth-config.js</code> لتفعيل التسجيل والدخول الحقيقي.
+                </div>
+
+                <div class="auth-message" id="auth-message" aria-live="polite"></div>
+
+                <form class="login-form auth-form" id="auth-form">
+                    <div class="auth-register-only hidden" id="register-name-field">
+                        <label class="form-field">
+                            <span>الاسم الكامل</span>
+                            <div class="input-wrap">
+                                <i class="fas fa-user"></i>
+                                <input type="text" id="auth-name" placeholder="اكتب اسمك الكامل">
+                            </div>
+                        </label>
+                    </div>
+
+                    <label class="form-field">
+                        <span>البريد الإلكتروني الشخصي</span>
+                        <div class="input-wrap">
+                            <i class="fas fa-envelope"></i>
+                            <input type="email" id="auth-email" placeholder="name@example.com" required>
+                        </div>
+                    </label>
+
+                    <label class="form-field">
+                        <span>كلمة المرور</span>
+                        <div class="input-wrap">
+                            <i class="fas fa-lock"></i>
+                            <input type="password" id="auth-password" placeholder="8 أحرف أو أكثر" required minlength="8">
+                        </div>
+                    </label>
+
+                    <div class="auth-register-only hidden" id="register-confirm-field">
+                        <label class="form-field">
+                            <span>تأكيد كلمة المرور</span>
+                            <div class="input-wrap">
+                                <i class="fas fa-shield-halved"></i>
+                                <input type="password" id="auth-confirm-password" placeholder="أعد كتابة كلمة المرور">
+                            </div>
+                        </label>
+                    </div>
+
+                    <div class="form-row">
+                        <label class="checkbox-field">
+                            <input type="checkbox" id="remember-session" checked>
+                            <span>تذكرني على هذا الجهاز</span>
+                        </label>
+                        <button type="button" class="text-link text-button" id="forgot-password-btn">نسيت كلمة المرور؟</button>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary login-submit" id="auth-submit-btn">
+                        <i class="fas fa-right-to-bracket"></i>
+                        <span id="auth-submit-label">دخول المشارك</span>
+                    </button>
+                </form>
+
+                <div class="auth-footer-note">
+                    بعد نجاح الدخول سيتم تحويلك تلقائيًا إلى الصفحة الداخلية للمشارك.
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="logo">
+            <div class="logo-icon">
+                <img src="assets/al-sanaa-logo.png" alt="شعار السنع" class="logo-mark">
+            </div>
+            <div class="logo-text">ال<span>سنع</span></div>
+        </div>
+        <p>السنع إرث الأولين نمارسه وننشره</p>
+        <p style="margin-top: 1rem; font-size: 0.9rem;">© 2026 حملة السنع الوطنية - دولة الإمارات العربية المتحدة</p>
+    </footer>
+
+    <script src="script.js"></script>
+    <script type="module" src="auth.js"></script>
+</body>
+</html>

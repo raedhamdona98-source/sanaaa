@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="حملة السنع الوطنية في الإمارات لإحياء قيم الآداب والسلوكيات التراثية بين الشباب.">
+    <meta name="keywords" content="السنع, إمارات, حملة, آداب, شباب, تراث">
+    <meta property="og:title" content="السنع - إرث الأولين">
+    <meta property="og:description" content="نمارسه وننشره">
+    <meta property="og:image" content="assets/al-sanaa-logo.png">
+    <title>السنع - إرث الأولين نمارسه وننشره</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="logo">
+            <div class="logo-icon">
+                <img src="assets/al-sanaa-logo.png" alt="شعار السنع" class="logo-mark">
+            </div>
+            <div class="logo-text">ال<span>سنع</span></div>
+        </div>
+        <button class="menu-toggle" onclick="toggleMenu()">
+            <i class="fas fa-bars"></i>
+        </button>
+        <nav>
+            <ul id="nav-menu">
+                <li><a href="#home">الرئيسية</a></li>
+                <li><a href="#about">عن الحملة</a></li>
+                <li><a href="#activities">الأنشطة</a></li>
+                <li><a href="#challenges">التحديات</a></li>
+                <li><a href="#ambassador">السفير</a></li>
+                <li><a href="#join">شارك الآن</a></li>
+                <li><a href="#contact">تواصل معنا</a></li>
+                <li><a href="login.html" class="nav-login-link">دخول المشاركين</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <div class="hero-logo-wrap">
+                <img src="assets/al-sanaa-logo.png" alt="شعار السنع" class="hero-logo">
+            </div>
+            <h1>ال<span>سنع</span> إرث الأولين</h1>
+            <p class="hero-tagline">نمارسه وننشره</p>
+            <p class="hero-desc">
+                حملة وطنية إماراتية تسعى لإحياء قيم "السنع" (الآداب والسلوكيات التراثية) لدى جيل الشباب، وتحويلها إلى ذكاء اجتماعي يعزز رقي الشخصية في المواقف اليومية.
+            </p>
+            <div class="cta-buttons">
+                <a href="#join" class="btn btn-primary">
+                    <i class="fas fa-video"></i>
+                    شارك بتحدي السنع
+                </a>
+                <a href="login.html" class="btn btn-secondary">
+                    <i class="fas fa-right-to-bracket"></i>
+                    دخول المشاركين
+                </a>
+                <a href="#about" class="btn btn-secondary">
+                    <i class="fas fa-info-circle"></i>
+                    اعرف أكثر
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats">
+        <div class="stat-item">
+            <div class="stat-number">95%</div>
+            <div class="stat-label">من الشباب يفتخرون بالسنع</div>
+        </div>
+        <div class="stat-item">
+            <div class="stat-number">40%</div>
+            <div class="stat-label">يمارسون البروتوكولات بشكل صحيح</div>
+        </div>
+        <div class="stat-item">
+            <div class="stat-number">82%</div>
+            <div class="stat-label">يفضلون المحتوى البصري السريع</div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="section-title">
+            <h2>عن الحملة</h2>
+            <p>نحول التقاليد القديمة إلى ذكاء اجتماعي عصري</p>
+        </div>
+        <div class="about-grid">
+            <div class="about-card">
+                <div class="about-icon">
+                    <i class="fas fa-heart"></i>
+                </div>
+                <h3>المفهوم</h3>
+                <p>إحياء قيم "السنع" لدى جيل الشباب (13-25 عاماً) وتحويلها من تقاليد قديمة إلى ذكاء اجتماعي يعزز رقي الشخصية.</p>
+            </div>
+            <div class="about-card">
+                <div class="about-icon">
+                    <i class="fas fa-bullseye"></i>
+                </div>
+                <h3>الهدف</h3>
+                <p>زيادة نسبة ممارسة البروتوكولات الصحيحة للسنع من 40% إلى أعلى من خلال محتوى تفاعلي عصري.</p>
+            </div>
+            <div class="about-card">
+                <div class="about-icon">
+                    <i class="fas fa-mobile-alt"></i>
+                </div>
+                <h3>الاستراتيجية</h3>
+                <p>استهداف الشباب على منصات تيك توك، إنستغرام، وسناب شات برسائل قصيرة وتفاعلية بعيدة عن الوعظ التقليدي.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Important Sana'a Values Section -->
+    <section class="important-values">
+        <div class="section-title">
+            <h2>أهم قيم السنع</h2>
+            <p>القيم الأساسية التي يجب ممارستها في حياتنا اليومية</p>
+        </div>
+        <div class="values-content">
+            <p>تشمل قيم السنع الأساسية الاحترام المتبادل، اللباقة في الكلام، الحفاظ على الهدوء والرقي في المواقف المختلفة، مساعدة الآخرين، والحرص على نظافة المكان والشخص. هذه القيم تعكس تراثنا الإماراتي الأصيل وتساعد في بناء مجتمع أكثر رقيًا وانسجامًا.</p>
+        </div>
+    </section>
+
+    <!-- Activities Section -->
+    <section class="activities" id="activities">
+        <div class="section-title">
+            <h2>أنشطتنا</h2>
+            <p>شارك معنا وكن جزءاً من الحملة</p>
+        </div>
+        <div class="activities-grid">
+            <div class="activity-card">
+                <div class="activity-image">
+                    <i class="fas fa-video"></i>
+                </div>
+                <div class="activity-content">
+                    <h3>تحدي #السنع_هويتنا</h3>
+                    <p>صوّر مقاطع فيديو تطبق السنع بطريقة إبداعية ومبتكرة وشاركها على منصات التواصل الاجتماعي.</p>
+                    <span class="activity-tag">#السنع_هويتنا</span>
+                </div>
+            </div>
+            <div class="activity-card">
+                <div class="activity-image">
+                    <i class="fas fa-clock"></i>
+                </div>
+                <div class="activity-content">
+                    <h3>سلسلة "دقيقة سنع"</h3>
+                    <p>فيديوهات تعليمية قصيرة جداً لمواقف محددة: كيف ترد، كيف تجلس، كيف تضيف للحديث.</p>
+                    <span class="activity-tag">دقيقة سنع</span>
+                </div>
+            </div>
+            <div class="activity-card">
+                <div class="activity-image">
+                    <i class="fas fa-users"></i>
+                </div>
+                <div class="activity-content">
+                    <h3>المجلس التفاعلي</h3>
+                    <p>ورش عمل عملية في الجامعات والمدارس لمحاكاة الواقع وتطبيق آداب المجالس الإماراتية.</p>
+                    <span class="activity-tag">ورش ميدانية</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Simple Challenges Section -->
+    <section class="challenges" id="challenges">
+        <div class="section-title">
+            <h2>تحديات بسيطة للزوار</h2>
+            <p>اختبر نفسك في قيم السنع من خلال ألعاب تفاعلية بسيطة</p>
+        </div>
+        <div class="challenges-grid">
+            <div class="challenge-card">
+                <div class="challenge-icon">
+                    <i class="fas fa-question-circle"></i>
+                </div>
+                <h3>اختبار السنع السريع</h3>
+                <p>أجب على أسئلة سريعة حول الآداب والسلوكيات التراثية.</p>
+                <button class="btn btn-primary" onclick="startQuiz()">ابدأ الاختبار</button>
+            </div>
+            <div class="challenge-card">
+                <div class="challenge-icon">
+                    <i class="fas fa-comments"></i>
+                </div>
+                <h3>محاكاة الحديث</h3>
+                <p>تدرب على كيفية الرد بلباقة في مواقف مختلفة.</p>
+                <button class="btn btn-primary" onclick="startConversationSim()">ابدأ المحاكاة</button>
+            </div>
+            <div class="challenge-card">
+                <div class="challenge-icon">
+                    <i class="fas fa-handshake"></i>
+                </div>
+                <h3>تحدي الترحيب</h3>
+                <p>تعلم طرق الترحيب التقليدية والحديثة.</p>
+                <button class="btn btn-primary" onclick="startGreetingChallenge()">ابدأ التحدي</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ambassador Section -->
+    <section class="ambassador" id="ambassador">
+        <div class="section-title">
+            <h2>سفير الحملة</h2>
+        </div>
+        <div class="ambassador-content">
+            <div class="ambassador-image">
+                <div class="ambassador-img" style="background: linear-gradient(135deg, var(--green) 0%, var(--green-light) 100%); height: 400px; display: flex; align-items: center; justify-content: center;">
+                    <i class="fas fa-user-astronaut" style="font-size: 8rem; color: var(--gold);"></i>
+                </div>
+                <div class="ambassador-badge">
+                    <i class="fas fa-rocket" style="font-size: 2rem; color: white;"></i>
+                </div>
+            </div>
+            <div class="ambassador-info">
+                <h2>هزاع المنصوري</h2>
+                <p class="role">رائد الفضاء الإماراتي - أول عربي في محطة الفضاء الدولية</p>
+                <p>يُمثّل هزاع المنصوري القدوة التي تجمع بين العالمية والأصالة، حيث يُجسّد كيف يمكن للإنسان الإماراتي أن يحتفظ بجذوره وتراثه وهو يُحقق إنجازات عالمية.</p>
+                <div class="ambassador-quote">
+                    <i class="fas fa-quote-right" style="color: var(--gold);"></i>
+                    "السنع ليس مجرد تقاليد، بل هو ذكاء اجتماعي يعكس رقي الشخصية الإماراتية في كل موقف."
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hashtag Section -->
+    <section class="hashtag-section" id="join">
+        <div class="hashtag-content">
+            <h2>#السنع_هويتنا</h2>
+            <p>انشر ثقتك بهويتك وشاركنا سنعك</p>
+            <div class="hashtag-box">
+                <h3>تابعنا على اليوتيوب</h3>
+                <p class="hashtag-subtitle">اكتشف محتوى حصري عن قيم السنع والآداب التراثية</p>
+                <div class="social-links">
+                    <a href="https://www.youtube.com/watch?v=oIcpVxQqy8E" class="social-link youtube-link" title="قناة اليوتيوب" target="_blank">
+                        <i class="fab fa-youtube"></i>
+                    </a>
+                </div>
+                <a href="https://www.youtube.com/watch?v=oIcpVxQqy8E" class="btn btn-primary hashtag-btn" target="_blank">
+                    <i class="fab fa-youtube"></i>
+                    زيارة القناة
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- QR Codes Section -->
+    <section class="qr-codes-section">
+        <div class="section-title">
+            <h2>تابعنا على اليوتيوب</h2>
+            <p>استخدم رموز QR للانضمام إلينا</p>
+        </div>
+        <div class="qr-container">
+            <div class="qr-item">
+                <h3>قناة اليوتيوب</h3>
+                <div id="qr-youtube" class="qr-code"></div>
+                <p>احسب الكود للانضمام لقناتنا على اليوتيوب</p>
+                <a href="https://www.youtube.com/watch?v=oIcpVxQqy8E" class="btn btn-primary" target="_blank">
+                    <i class="fab fa-youtube"></i>
+                    زيارة القناة
+                </a>
+            </div>
+            <div class="qr-item">
+                <h3>الموقع الرسمي</h3>
+                <div id="qr-website" class="qr-code"></div>
+                <p>احسب الكود للوصول لموقعنا</p>
+                <a href="index.html" class="btn btn-primary">
+                    <i class="fas fa-globe"></i>
+                    زيارة الموقع
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="section-title">
+            <h2>تواصل معنا</h2>
+            <p>نرحب بأسئلتكم واقتراحاتكم</p>
+        </div>
+        <div class="contact-content">
+            <div class="contact-info">
+                <div class="info-item">
+                    <div class="info-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <div class="info-content">
+                        <h3>البريد الإلكتروني</h3>
+                        <p>info@alsanaa.ae</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <div class="info-icon">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <div class="info-content">
+                        <h3>الهاتف</h3>
+                        <p>+971 50 123 4567</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <div class="info-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <div class="info-content">
+                        <h3>الموقع</h3>
+                        <p>دبي، الإمارات العربية المتحدة</p>
+                    </div>
+                </div>
+            </div>
+            <div class="contact-form">
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label for="name">الاسم الكامل</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">البريد الإلكتروني</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">الموضوع</label>
+                        <input type="text" id="subject" name="subject" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">الرسالة</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">
+                        <i class="fas fa-paper-plane"></i>
+                        إرسال الرسالة
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter">
+        <div class="newsletter-content">
+            <div class="newsletter-text">
+                <h2>اشترك في نشرتنا الإخبارية</h2>
+                <p>احصل على آخر الأخبار والتحديثات حول حملة السنع</p>
+            </div>
+            <div class="newsletter-form">
+                <form id="newsletterForm">
+                    <input type="email" placeholder="أدخل بريدك الإلكتروني" required>
+                    <button type="submit" class="btn btn-primary">
+                        <i class="fas fa-envelope"></i>
+                        اشتراك
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="logo">
+            <div class="logo-icon">
+                <img src="assets/al-sanaa-logo.png" alt="شعار السنع" class="logo-mark">
+            </div>
+            <div class="logo-text">ال<span>سنع</span></div>
+        </div>
+        <p>السنع إرث الأولين نمارسه وننشره</p>
+        <p style="margin-top: 1rem; font-size: 0.9rem;">© 2026 حملة السنع الوطنية - دولة الإمارات العربية المتحدة</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

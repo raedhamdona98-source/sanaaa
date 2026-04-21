@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الصفحة الداخلية للمشارك - السنع</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dashboard-page" data-page="dashboard">
+    <header>
+        <a href="index.html" class="logo logo-link">
+            <div class="logo-icon">
+                <img src="assets/al-sanaa-logo.png" alt="شعار السنع" class="logo-mark">
+            </div>
+            <div class="logo-text">ال<span>سنع</span></div>
+        </a>
+        <button class="menu-toggle" onclick="toggleMenu()">
+            <i class="fas fa-bars"></i>
+        </button>
+        <nav>
+            <ul id="nav-menu">
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="index.html#activities">الأنشطة</a></li>
+                <li><a href="dashboard.html" class="nav-login-link">لوحة المشارك</a></li>
+                <li><button type="button" class="nav-logout-btn" id="logout-btn">تسجيل الخروج</button></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="dashboard-shell">
+        <section class="dashboard-hero">
+            <div>
+                <span class="dashboard-kicker">الصفحة الداخلية</span>
+                <h1>مرحبًا <span id="participant-name">بك</span></h1>
+                <p id="participant-email">جارٍ التحقق من الجلسة...</p>
+            </div>
+            <div class="dashboard-status-card">
+                <span class="status-dot"></span>
+                <div>
+                    <strong>الحساب نشط</strong>
+                    <p>تم تسجيل دخولك بنجاح ويمكنك الآن الوصول إلى محتوى المشاركين.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="dashboard-grid">
+            <article class="dashboard-card">
+                <div class="dashboard-card-icon">
+                    <i class="fas fa-bullhorn"></i>
+                </div>
+                <h2>آخر إعلان</h2>
+                <p>تم فتح استقبال المشاركات الجديدة لهذا الأسبوع. تأكد من مراجعة الإرشادات قبل الرفع.</p>
+            </article>
+
+            <article class="dashboard-card">
+                <div class="dashboard-card-icon">
+                    <i class="fas fa-list-check"></i>
+                </div>
+                <h2>حالتك الحالية</h2>
+                <p>الحساب مفعل وجاهز. يمكنك الآن استخدام هذه الصفحة كنقطة دخول للميزات الداخلية القادمة.</p>
+            </article>
+
+            <article class="dashboard-card">
+                <div class="dashboard-card-icon">
+                    <i class="fas fa-calendar-days"></i>
+                </div>
+                <h2>التحدي القادم</h2>
+                <p>تحدي "السنع في المجالس" سيكون متاحًا قريبًا داخل لوحة المشاركين عند اكتمال الربط الخلفي.</p>
+            </article>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+    <script type="module" src="auth.js"></script>
+</body>
+</html>
